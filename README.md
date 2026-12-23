@@ -13,6 +13,6 @@
 | [**taste-vector-scoring**](https://github.com/kxngv1n/taste-vector-scoring)<br>다기준 평가 | 취향과 장소를 같은 6개 축으로 표현하고 점수와 범주별 최소 개수로 LLM에 전달할 후보를 선별 | LLM에 전달하는 후보 데이터 평균 54% 감소 |
 | [**mtti-travel-type**](https://github.com/kxngv1n/mtti-travel-type)<br>측정 도구 설계 | 상황판단형 20문항의 응답을 알고리즘이 사용할 6차원 취향 벡터로 변환 | 무작위 응답 기준선으로 측정 특성 분석<br>[웹 데모](https://kxngv1n.github.io/mtti-travel-type/) |
 
-`travel-route-repair` 이하 네 저장소는 2026년 여행 일정 서비스에 적용한 기능을 독립 모듈로 재구성한 것이다. 성향 검사, 후보 선별, 권역 배정, LLM 일정 생성, 동선 보정의 순서로 연결된다.
+`travel-route-repair` 이하 네 저장소는 2026년에 직접 개발한 여행 일정 서비스의 기능을 독립 모듈로 재구성한 것이다. 성향 검사, 후보 선별, 권역 배정, LLM 일정 생성, 동선 보정의 순서로 연결된다.
 
 **사용 기술** TypeScript, Python(pandas, NumPy, Matplotlib), Jupyter, GitHub Actions, SciVal, Scopus
